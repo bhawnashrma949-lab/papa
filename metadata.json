@@ -1,0 +1,6 @@
+{
+  "name": "ExtremePlayer",
+  "description": "4K HDR & Dolby Vision spatial audio media player powered by libmpv, libplacebo Vulkan shaders, and real-time HRTF binaural DSP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

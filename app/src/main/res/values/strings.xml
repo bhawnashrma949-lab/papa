@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ExtremePlayer</string>
+    <string name="tagline">4K HDR · Spatial Audio Engine</string>
+    <string name="nav_cinema">Cinema</string>
+    <string name="nav_studio">Audio Lab</string>
+    <string name="nav_settings">Engine</string>
+    <string name="action_open_file">Open Media</string>
+    <string name="action_open_url">Stream URL</string>
+    <string name="action_play_now">Play</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_close">Close</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_back">Back</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_seek_back">Rewind 10 seconds</string>
+    <string name="action_seek_forward">Forward 10 seconds</string>
+    <string name="action_audio_presets">Spatial Audio</string>
+    <string name="action_video_presets">HDR &amp; Vision</string>
+    <string name="action_aspect">Aspect</string>
+    <string name="action_subtitles">Subtitles</string>
+    <string name="action_tracks">Tracks</string>
+    <string name="action_lock">Lock Controls</string>
+    <string name="action_unlock">Unlock Controls</string>
+    <string name="action_rotate">Rotate Screen</string>
+    <string name="empty_recent_title">Your Private Screening Room</string>
+    <string name="empty_recent_body">Open a local 4K HDR/MKV movie or paste a stream URL to unlock real-time spatial audio and Dolby Vision tone mapping.</string>
+    <string name="dialog_url_title">Play Network Stream</string>
+    <string name="dialog_url_hint">https://example.com/movie.mkv</string>
+    <string name="dialog_url_title_hint">Optional Title (for logo lookup)</string>
+    <string name="dialog_url_error">Enter a valid http, https, rtsp, or rtmp URL.</string>
+    <string name="showcase_header">Reference 4K &amp; Spatial Showcase</string>
+    <string name="continue_header">Recent Playback</string>
+    <string name="library_header">Your Media</string>
+    <string name="specs_badge_dv">Dolby Vision</string>
+    <string name="specs_badge_atmos">Dolby Atmos</string>
+    <string name="specs_badge_hdr10p">HDR10+</string>
+    <string name="specs_badge_hdr10">HDR10</string>
+    <string name="specs_badge_4k">4K UHD</string>
+    <string name="specs_badge_oar">OAR V1</string>
+</resources>
