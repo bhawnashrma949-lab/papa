@@ -64,6 +64,26 @@ jobs:
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
 
+      - name: Generate Debug Keystore if Missing
+        working-directory: ${{ steps.locate.outputs.project_dir }}
+        run: |
+          mkdir -p app
+          if [ ! -f "app/debug.keystore" ]; then
+            keytool -genkeypair -v \
+              -keystore app/debug.keystore \
+              -storepass android \
+              -alias androiddebugkey \
+              -keypass android \
+              -keyalg RSA \
+              -keysize 2048 \
+              -validity 10000 \
+              -dname "CN=Android Debug,O=Android,C=US"
+          fi
+          mkdir -p ~/.android
+          if [ ! -f ~/.android/debug.keystore ]; then
+            cp app/debug.keystore ~/.android/debug.keystore
+          fi
+
       - name: Make gradlew executable & Build Debug APK
         working-directory: ${{ steps.locate.outputs.project_dir }}
         run: |
@@ -73,7 +93,4 @@ jobs:
       - name: Upload Debug APK Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: ExtremePlayer-Debug-APK
-          path: ${{ steps.locate.outputs.project_dir }}/app/build/outputs/apk/debug/*.apk
-          if-no-files-found: error
-          retention-days: 30
+          name
